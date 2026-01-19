@@ -1,0 +1,1 @@
+{"name":"ui5.quickstart","version":"1.0.0","description":"Il tutorial di avvio rapido di UI5","scripts":{"start":"ui5 serve -o index.html"},"devDependencies":{"@ui5/cli":"^4.0.39"}}
